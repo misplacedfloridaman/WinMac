@@ -75,6 +75,7 @@ let inputOptions = [
            "Default uses keyboard prompts on PC and Xbox on Legacy. Custom icons require a supported game build. Keyboard icons use the PC layout."),
     Option("HOST_PADS", "Game controllers", "1:On|0:Off", "Pair a DualSense, Xbox or other SDL-compatible controller with macOS before play."),
     Option("ONE_PAD", "Combine keyboard and controllers", "1:On|0:Off", "On by default. Turn off to expose separate controllers."),
+    Option("APP", "Game as its own app", "1:On|0:Off", "Off by default. On runs the game as its own Mac app (target/WinMac Game.app, or the name in WINMAC_APP_NAME), with its own Dock icon, which screen recording and automation tools can select."),
     Option("MOUSE_PAD", "Mouse look"),
     Option("MOUSE_SENS", "Mouse speed", "0.5|0.75|1|1.25|1.5|1.75|2|2.5|3"),
     Option("MOUSE_DEADZONE", "Mouse dead zone", "0|0.05|0.1|0.15|0.2|0.25|0.3"),
